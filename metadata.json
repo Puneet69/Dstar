@@ -1,0 +1,6 @@
+{
+  "name": "DSTAR — Precision Everyday Objects",
+  "description": "Direct-to-consumer e-commerce platform and private operations console for DSTAR Studio. INR pricing, GST invoicing, Razorpay & COD checkout, WhatsApp/Email alerts, and live traffic analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
